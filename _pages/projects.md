@@ -1,6 +1,6 @@
 ---
 layout: page
-title: open source
+title: Open Source
 permalink: /projects/
 nav: false
 nav_order: 4

@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<div class="post">
+  <header class="post-header title-card">
+    <h1 class="post-title">
+      {{ site.first_name }}
+      {{ site.last_name }}
+    </h1>
+    <p class="title-card-topics">{{ page.subtitle }}</p>
+    <div class="profile">
+      <svg class="at-field" viewBox="-100 -100 200 200" aria-hidden="true">
+        {% for i in (1..8) %}
+          <polygon
+            style="--ring: {{ i }}"
+            vector-effect="non-scaling-stroke"
+            points="92,38 38,92 -38,92 -92,38 -92,-38 -38,-92 38,-92 92,-38"
+          />
+        {% endfor %}
+      </svg>
+      {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+      {% capture profile_alt %}Portrait of {{ site.first_name }} {{ site.last_name }}{% endcapture %}
+      {% include figure.liquid loading="eager" path=profile_image_path class="img-fluid" alt=profile_alt cache_bust=true %}
+    </div>
+  </header>
+
+  <article>
+    {{ content }}
+
+    {% if page.social %}
+      <div class="social">
+        <div class="contact-icons">{% social_links %}</div>
+
+        <div class="contact-note">{{ site.contact_note }}</div>
+      </div>
+    {% endif %}
+  </article>
+</div>

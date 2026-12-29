@@ -28,8 +28,9 @@ Open http://127.0.0.1:4000/.
 - Portrait, paper figures, and organization logos: `assets/img/`
 - Original award certificates: `assets/certificates/`
 - Homepage and publication sizing: `_sass/_homepage.scss`
+- Evangelion theme (colors, fonts, title cards): `_sass/_eva.scss`
 
-RePIC links to the author-supplied OpenReview page and PDF, and is listed as "arXiv version forthcoming". Add its arXiv ID to the BibTeX entry when the preprint is released.
+RePIC links to the author-supplied OpenReview page and PDF, and is listed as "To appear". When the preprint is released, add its arXiv ID to the BibTeX entry and remove the note. Its code and website links are commented out above the entry until the repository is public.
 
 ## GitHub Pages
 
@@ -46,4 +47,4 @@ bundle exec al-folio upgrade audit --no-fail
 bundle exec jekyll build
 ```
 
-Four local overrides are tracked in `.al-folio-overrides.yml`: `_includes/news.liquid` displays month-level news dates; `assets/css/main.scss` loads the site-specific styles; `_includes/header.liquid` adds the homepage brand; and `_layouts/bib.liquid` adds GitHub icons and repository star counts to code links. The starter's sample publications, blog posts, placeholder CV, tracking configuration, and unrelated demo pages are not included.
+Five local overrides are tracked in `.al-folio-overrides.yml`: `_includes/news.liquid` displays month-level news dates; `assets/css/main.scss` loads the site-specific styles; `_includes/header.liquid` adds the homepage brand and makes light the default color mode; `_layouts/about.liquid` renders the title card; and `_layouts/bib.liquid` adds GitHub icons and repository star counts to code links. The starter's sample publications, blog posts, placeholder CV, tracking configuration, and unrelated demo pages are not included.
